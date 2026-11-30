@@ -29,6 +29,7 @@ Paths without `../` are inside `docs/`.
 | See which published conventions each folder type follows, and where the repo differs on purpose | `repository_conventions.md` |
 | Work with the evaluation events, DEV/TEST split, answer key, t0, or rebuild the event set | `../evaluation/README.md` |
 | Find an article to cite, or see what earlier sessions found out | `../knowledge/README.md` |
+| Look something up in the private knowledge vault, or add new knowledge to it | `knowledge_vault.md` |
 | Use or change the thesis table of contents, or write LaTeX | `../thesis/README.md` |
 | Understand the original concept as sent to the advisor (Oct 2026; B and the framing are superseded), find the diagrams or the current e-mail draft | `../knowledge/advisor/README.md` |
 

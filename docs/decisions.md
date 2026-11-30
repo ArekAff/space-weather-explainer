@@ -194,3 +194,14 @@ an earlier one and over any snapshot document in `docs/`. Only Arek decides; age
   `docs/README.md`, `docs/CLAUDE.md`, `docs/claude_md_guide.md`, `docs/repository_conventions.md`,
   `code/CLAUDE.md`, `code/ingestion/CLAUDE.md`, `code/platform/CLAUDE.md`, and new `CLAUDE.md` and `README.md`
   files in `evaluation/`, `thesis/`, `knowledge/`, `knowledge/advisor/`, `dataset_research/`, `code/`, `data/`.
+
+## 2026-11-30
+
+- **A private Obsidian vault holds the project knowledge; agents look things up there and keep it current** (Arek:
+  "start a new session of the knowledge indexing where there is a new knowledge" and, for information from the
+  available resources, "rather then searching it throught knowledge itself it should use the vault and the skill
+  for search"). The vault (`C:\Users\areka\OneDrive\Pulpit\magisterka_wiki`, outside the repo) was built the same day
+  from the docs, `knowledge/`, the advisor material, `thesis/` and all 67 PDFs. It is private and never an input of
+  the platform. The repo stays the source of truth when the two differ. Details and the ingest procedure:
+  `knowledge_vault.md`; what was checked: `knowledge/findings/2026-11-30_obsidian_vault_and_full_text_checks.md`.
+  Affects: root `CLAUDE.md` ("How to work here"), `docs/README.md`, new `docs/knowledge_vault.md`.

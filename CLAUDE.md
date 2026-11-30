@@ -96,6 +96,13 @@ shock (DONKI IPS), CME speed and driver type only in C and C-decision.
   that costs money or is hard to undo (bulk downloads of many GB, deleting data, publishing anything).
 - **Record what you find.** Before the final message, write anything a later session would have to rediscover
   into `knowledge/findings/` (one dated note, template in its `README.md`). Knowledge must not get lost (Arek).
+- **Look up in the vault first.** For what the project already knows (decisions, design rules, papers, findings,
+  advisor requests), query Arek's private Obsidian vault with the skill `claude-obsidian:wiki-query` instead of
+  reading through `knowledge/` and `docs/`; then open the repo file it points to, which wins if they differ. The
+  vault is never an input of the platform. How: `docs/knowledge_vault.md`.
+- **Index new knowledge.** After a task that adds or changes knowledge (findings, sources, advisor material, thesis,
+  decisions, open questions, design docs), run a vault ingest as its own step (`claude-obsidian:wiki-ingest`), or ask
+  Arek to start a new session for it. Apply only with Arek's approval of the preview (`docs/knowledge_vault.md`).
 - **Never invent** URLs, endpoints, dataset IDs, numbers or citations. Mark anything not tried as "untested".
 - **Language.** Code, comments, commit messages, logs and these CLAUDE.md files: English. Anything for the advisor or
   the thesis text: Polish. End-user explanations from the platform: Polish, with quoted sources in the original
