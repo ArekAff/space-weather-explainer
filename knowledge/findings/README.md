@@ -8,6 +8,7 @@ it out again. Newest at the bottom of the index.
 | Date | Note | Finding in one line | Status |
 |---|---|---|---|
 | 2026-11-14 | `2026-11-14_repository_reorganization_checks.md` | What depends on file paths in this repo, and what was verified after the reorganization | current |
+| 2026-11-30 | `2026-11-30_obsidian_vault_and_full_text_checks.md` | Private Obsidian vault built from the repo; finding-note numbers checked against the full text of the papers: most confirmed, `krauss2024` table mapping and two phrasings not confirmed; RTK downtime (B080) has no source | current |
 
 ## Template
 
